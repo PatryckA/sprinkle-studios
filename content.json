@@ -17,20 +17,12 @@
     "intro": "Fresh bakes, big smiles. We take cash and card. Get in early before the cupcakes run out!",
     "list": [
       {
-        "date": "2026-11-21",
+        "date": "2026-12-19",
         "start": "09:00",
         "end": "14:00",
         "name": "Newington Marketplace",
         "suburb": "Newington",
-        "note": "My first proper market stall!"
-      },
-      {
-        "date": "",
-        "start": "09:00",
-        "end": "13:00",
-        "name": "New market",
-        "suburb": "",
-        "note": ""
+        "note": "With some Christmas-themed treats!"
       }
     ],
     "mapButton": "Map",
